@@ -61,3 +61,4 @@ R packages: dplyr, tidyr, lubridate, ggplot2, readr, stringr, httr, jsonlite, pu
 ---
 
 Author: Ehsan Suez
+PhD Candidate, Institute of Bioinformatics, University of Georgia
